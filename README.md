@@ -1,7 +1,8 @@
 # 🚕 Rush Hour Game (Assembly Language)
 
-**Computer Organization & Assembly Language – Final Project**  
-BS Artificial Intelligence | Fall 2025  
+
+Szabist University Islamabad **Computer Organization & Assembly Language – Final Project**  
+BS Artificial Intelligence | Fall 2026  
 
 ---
 
